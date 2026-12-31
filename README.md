@@ -1,17 +1,17 @@
-```text
+<div align="center">
+
+<pre>
 ██╗     ███████╗███████╗███████╗███████╗███████╗
 ██║     ██╔════╝██╔════╝██╔════╝╚══███╔╝╚══███╔╝
 ██║     █████╗  ███████╗███████╗  ███╔╝   ███╔╝ 
 ██║     ██╔══╝  ╚════██║╚════██║ ███╔╝   ███╔╝  
 ███████╗███████╗███████║███████║███████╗███████╗
 ╚══════╝╚══════╝╚══════╝╚══════╝╚══════╝╚══════╝
-```
+</pre>
 
-<div align="center">
+<h1>✦ Lesszz — Minecraft Plugin Developer ✦</h1>
 
-# ✦ Lesszz — Minecraft Plugin Developer ✦
-
-**Desenvolvimento de plugins em Java para servidores Paper, com foco em mecânicas customizadas, organização e boa experiência dentro do jogo.**
+<p><strong>Desenvolvimento de plugins em Java para servidores Paper, com foco em mecânicas customizadas, organização e boa experiência dentro do jogo.</strong></p>
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
