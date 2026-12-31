@@ -55,7 +55,7 @@ status: "Construindo novos projetos e evoluindo na prática"
 | Área | Ferramentas & Bibliotecas |
 | :---: | :--- |
 | **Linguagem & Build** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) ![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white) |
-| **Minecraft APIs** | ![Paper API](https://img.shields.io/badge/Paper_API-26.3-00D2FF?style=flat-square&labelColor=0D1117) ![Adventure](https://img.shields.io/badge/Adventure_%2F_MiniMessage-3A7BD5?style=flat-square&labelColor=0D1117) ![PDC](https://img.shields.io/badge/PersistentDataContainer-Dados_no_Item-5865F2?style=flat-square&labelColor=0D1117) |
+| **Minecraft APIs** | ![Paper API](https://img.shields.io/badge/Paper_API-Todas_as_Vers%C3%B5es-00D2FF?style=flat-square&labelColor=0D1117) ![Adventure](https://img.shields.io/badge/Adventure_%2F_MiniMessage-3A7BD5?style=flat-square&labelColor=0D1117) ![PDC](https://img.shields.io/badge/PersistentDataContainer-Dados_no_Item-5865F2?style=flat-square&labelColor=0D1117) |
 | **Ambiente & Fluxo** | ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 
 </div>
@@ -103,8 +103,8 @@ src/main/
     <th>Link</th>
   </tr>
   <tr>
-    <td><strong>🚧 Em breve</strong></td>
-    <td>Primeiro plugin oficial em fase de publicação (repositório e documentação dedicada em preparo).</td>
+    <td><strong>⚔️ LezzEdit</strong></td>
+    <td>Plugin voltado à edição e personalização avançada de itens dentro do jogo, reunindo customização visual, atributos extras e encantamentos além dos limites padrão, com interface prática para administradores.</td>
     <td><code>Java</code> • <code>Paper</code></td>
     <td><em>Em breve</em></td>
   </tr>
