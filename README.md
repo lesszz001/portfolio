@@ -43,7 +43,7 @@ Busco construir sistemas práticos para administradores e jogadores, juntando c�
 desenvolvedor: "Lesszz"
 foco: "Plugins Minecraft (Paper / Java)"
 estilo: "Código limpo, interfaces claras no chat e sistemas customizados"
-status: "Construindo novos projetos e evoluindo na prática"
+status: "Ativo no desenvolvimento de plugins para Minecraft"
 ```
 
 ---
@@ -93,40 +93,18 @@ src/main/
 
 ## 📦 Projetos
 
-> Esta seção será atualizada conforme cada repositório oficial for publicado no GitHub.
-
 <table>
   <tr>
     <th>Projeto</th>
     <th>Descrição</th>
     <th>Stack</th>
-    <th>Link</th>
   </tr>
   <tr>
     <td><strong>⚔️ LezzEdit</strong></td>
     <td>Plugin voltado à edição e personalização avançada de itens dentro do jogo, reunindo customização visual, atributos extras e encantamentos além dos limites padrão, com interface prática para administradores.</td>
     <td><code>Java</code> • <code>Paper</code></td>
-    <td><em>Em breve</em></td>
-  </tr>
-  <tr>
-    <td><strong>💡 Próximo projeto</strong></td>
-    <td>Espaço reservado para futuros plugins e experimentos para servidores Minecraft.</td>
-    <td><code>Java</code> • <code>Paper</code></td>
-    <td><em>Planejado</em></td>
   </tr>
 </table>
-
----
-
-## 🗺️ Foco Atual & Próximos Passos
-
-- [x] Estruturação de plugins Paper com Maven e IntelliJ IDEA
-- [x] Comandos customizados, permissões (`plugin.yml`) e `TabCompleter` dinâmico
-- [x] Estilização avançada de mensagens e itens com MiniMessage
-- [x] Uso de `PersistentDataContainer` e ouvintes de eventos
-- [ ] Publicação dos primeiros repositórios oficiais com documentação própria
-- [ ] Trabalhar com arquivos de configuração (`config.yml`) editáveis pelo dono do servidor
-- [ ] Criar sistemas mais avançados de combate, efeitos e menus em inventário (GUI)
 
 ---
 
@@ -134,23 +112,13 @@ src/main/
 
 <div align="center">
 
-Quer trocar uma ideia, acompanhar os próximos plugins ou falar sobre um projeto de Minecraft?
-
-<p>
-  <a href="https://github.com/SEU-USUARIO">
-    <img src="https://img.shields.io/badge/GitHub-SEU--USUARIO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:SEU-EMAIL@exemplo.com">
-    <img src="https://img.shields.io/badge/Email-Contato-00D2FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
-  </a>
-  <a href="https://discord.com">
-    <img src="https://img.shields.io/badge/Discord-SEU_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-</p>
+<p>Quer trocar uma ideia ou conversar sobre desenvolvimento de plugins para Minecraft? Fique à vontade para acompanhar os projetos e interagir diretamente pelo meu perfil no GitHub.</p>
 
 <br />
 
 <img src="https://img.shields.io/badge/Desenvolvedor-Lesszz-00D2FF?style=for-the-badge&labelColor=0D1117" alt="Desenvolvedor Lesszz" />
+
+<br /><br />
 
 <sub>Feito com Java, blocos e café • Paper API</sub>
 
