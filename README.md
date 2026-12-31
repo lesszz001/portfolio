@@ -15,7 +15,6 @@
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Paper_API-26.3-00D2FF?style=for-the-badge&labelColor=0D1117" alt="Paper API" />
   <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
   <img src="https://img.shields.io/badge/MiniMessage-3A7BD5?style=for-the-badge&labelColor=0D1117" alt="MiniMessage" />
   <img src="https://img.shields.io/badge/Minecraft-Plugins-62B47A?style=for-the-badge&labelColor=0D1117" alt="Minecraft Plugins" />
