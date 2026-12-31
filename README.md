@@ -9,7 +9,7 @@
 ╚══════╝╚══════╝╚══════╝╚══════╝╚══════╝╚══════╝
 </pre>
 
-<h1>✦ Lesszz — Minecraft Plugin Developer ✦</h1>
+<h1>✦ Minecraft Plugin Developer ✦</h1>
 
 <p><strong>Desenvolvimento de plugins em Java para servidores Paper, com foco em mecânicas customizadas, organização e boa experiência dentro do jogo.</strong></p>
 
